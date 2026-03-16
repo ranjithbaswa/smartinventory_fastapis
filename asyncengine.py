@@ -19,7 +19,7 @@ db_url = settings.DATABASE_URL
 db_url = db_url.replace("postgresql://", "postgresql+asyncpg://")
 
 # remove unsupported parameter
-db_url = db_url.replace("?sslmode=disable", "")`
+db_url = db_url.replace("?sslmode=disable", "")
 
 
 # Create async engine
