@@ -12,6 +12,7 @@ def create_application() -> FastAPI:
           debug=True
     )
     application.include_router(api_router, prefix=settings.API_V1_PREFIX)
+                
     return application
 
 app = create_application()
